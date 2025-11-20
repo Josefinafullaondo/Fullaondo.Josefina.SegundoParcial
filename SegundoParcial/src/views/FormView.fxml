@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<VBox spacing="10" xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" 
+      fx:controller="controllers.FormularioController" style="-fx-padding: 20;">
+    
+    <Label text="Datos del Robot" style="-fx-font-weight: bold;"/>
+    
+    <HBox spacing="10">
+        <RadioButton fx:id="rbDomestico" text="Doméstico" selected="true">
+            <toggleGroup><ToggleGroup fx:id="tipoGroup"/></toggleGroup>
+        </RadioButton>
+        <RadioButton fx:id="rbIndustrial" text="Industrial" toggleGroup="$tipoGroup"/>
+    </HBox>
+
+    <TextField fx:id="txtNombre" promptText="Nombre"/>
+    <TextField fx:id="txtSerie" promptText="Nro. Serie (Único)"/>
+    <TextField fx:id="txtEnergia" promptText="Energía (0-100)"/>
+    
+    <VBox fx:id="panelExtra" spacing="5">
+        <Label fx:id="lblExtra" text="Cant. Tareas:"/>
+        <TextField fx:id="txtExtra"/>
+    </VBox>
+
+    <HBox spacing="10" alignment="CENTER_RIGHT">
+        <Button text="Cancelar" onAction="#onCancelar"/>
+        <Button text="Guardar" onAction="#onGuardar"/>
+    </HBox>
+</VBox>

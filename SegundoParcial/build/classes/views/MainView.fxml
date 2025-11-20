@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.MainController">
+    <top>
+        <Label text="Gestión de Robots" style="-fx-font-size: 18px; -fx-padding: 10;"/>
+    </top>
+    <center>
+        <ListView fx:id="listViewRobots" />
+    </center>
+    <right>
+        <VBox spacing="10" style="-fx-padding: 10;">
+            <Button text="Agregar" onAction="#onAgregar" maxWidth="Infinity"/>
+            <Button text="Modificar" onAction="#onModificar" maxWidth="Infinity"/>
+            <Button text="Eliminar" onAction="#onEliminar" maxWidth="Infinity"/>
+            <Separator/>
+            <Button text="Ver Baja Energía" onAction="#onVerBajaEnergia" maxWidth="Infinity" style="-fx-text-fill: red;"/>
+        </VBox>
+    </right>
+</BorderPane>

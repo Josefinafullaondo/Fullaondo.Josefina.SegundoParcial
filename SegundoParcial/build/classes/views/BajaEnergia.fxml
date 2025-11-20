@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<BorderPane xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml" fx:controller="controllers.BajaEnergiaController">
+    <top>
+        <Label text="Robots con Baja Energía (&lt; 20)" style="-fx-padding: 10; -fx-font-weight: bold;"/>
+    </top>
+    <center>
+        <ListView fx:id="listViewBaja"/>
+    </center>
+    <bottom>
+        <Button text="Exportar a CSV" onAction="#onExportarCSV" BorderPane.alignment="CENTER" style="-fx-padding: 10;"/>
+    </bottom>
+</BorderPane>
